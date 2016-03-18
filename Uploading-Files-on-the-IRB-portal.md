@@ -1,0 +1,4 @@
+Users of the IRB portal will able to upload document only in pdf and word document format on the portal which filling the application.
+The UploadDoc function will first check if the chosen file falls within the range of accepted file. If it is, this file is then uploaded onto the browsers. The function uses the name of the file as save on the local drive.
+A function called storeUploadedFile is called to store the document to the IRB appliaction. This function will first of all check if a file has been uploaded. It there a file on the browser , it will store it details onto the database and the data as well.
+These two functions were created the projectUsers2 class. After which they were implemented in the UploadFile page. This page was also used to test the functions.
