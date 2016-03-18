@@ -8,5 +8,5 @@ Edit.php
 
 This class contains functions that enable an IRB Applicant to open an application they were previously working on and continue to fill the form and save the file before submission.
 
-how to use Submit.php page 
+how to use Submit2.php page 
 Fill all required fills on the IRB application form  and click the "submit" button once you are done filling the required fields. You would receive a confirmation message about the successful submission of your application.
