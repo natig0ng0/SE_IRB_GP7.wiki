@@ -5,4 +5,5 @@ In this portal you will able to submit IRB's to various lecturers and faculty ca
 After you have logged in successfully, the user can check the status of their IRB, they can apply for an IRB and they can cancel an IRB  
 
 Submitting a Completed IRB Application Form using Ajax Implementation
-Fill all required fills on the IRB application form  and click the "submit" button once you are done filling the required fields. You would receive a confirmation message about the successful submission of your application.
+how the submit feature implemented can be tested. 
+Fill all required fields on the IRB application form  and click the "submit" button once you are done filling the required fields. You would receive a confirmation message about the successful submission of your application.
