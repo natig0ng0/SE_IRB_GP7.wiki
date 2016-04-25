@@ -1,0 +1,2 @@
+# How the submit feature implemented can be tested. 
+Fill all required fields on the IRB application form and click the "submit" button once you are done filling the required fields. The details of your form would be entered into the database and You would receive a confirmation message about the successful submission of your application.
